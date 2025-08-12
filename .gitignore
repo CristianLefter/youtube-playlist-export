@@ -1,0 +1,11 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Python/venv (if any future tooling)
+__pycache__/
+*.pyc
+.venv/
+
+# VS Code
+.vscode/
